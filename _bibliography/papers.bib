@@ -1,0 +1,21 @@
+---
+---
+
+@inproceedings{thomas2025splinesplat,
+  abbr        = {SIGGRAPH Asia},
+  bibtex_show = {true},
+  selected    = {true},
+  preview     = {splinesplat.jpg},
+  title       = {SplineSplat: Representing Radiance Fields Using B-Splines},
+  author      = {Thomas, Nygel George and Seelamantula, Chandra Sekhar},
+  booktitle   = {Proceedings of the SIGGRAPH Asia 2025 Technical Communications},
+  series      = {SA Technical Communications '25},
+  publisher   = {ACM},
+  location    = {Hong Kong},
+  year        = {2025},
+  pages       = {1--4},
+  doi         = {10.1145/3757376.3771418},
+  abstract    = {3D Gaussian Splatting (3DGS) has revolutionized novel view synthesis by offering excellent visual quality, real-time rendering and faster training. However, the infinite support and inherent smoothness of Gaussian kernels limit their ability to reconstruct fine geometric details and high-frequency texture, while also introducing domain-clipping artifacts near scene boundaries. We introduce SplineSplat, a novel approach that replaces Gaussian kernels with compactly supported and scalable polynomial B-spline bases, specifically, linear, quadratic, and cubic splines. B-Splines offer improved spatial localization, greater representational flexibility, and efficient evaluation through piecewise-polynomial definitions. We utilize fast spline computation strategies that enable significant training acceleration without sacrificing rendering quality or speed. Evaluations on the Mip-NeRF 360 static dataset and NVIDIA dynamic dataset demonstrate that SplineSplat matches the reconstruction fidelity of 3DGS while reducing training time by up to 18\%, making it an effective kernel for high-performance radiance-field representations.},
+  website     = {https://nygelakany.github.io/splinesplat/},
+  code        = {https://github.com/nygelakany/splinesplat}
+}

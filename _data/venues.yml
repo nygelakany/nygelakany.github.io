@@ -1,0 +1,4 @@
+# Badge colour and link for each `abbr` used in _bibliography/papers.bib.
+"SIGGRAPH Asia":
+  url: https://asia.siggraph.org/2025/
+  color: "#b3263b"
