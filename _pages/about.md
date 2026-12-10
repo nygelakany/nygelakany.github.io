@@ -29,7 +29,9 @@ latest_posts:
 I am a PhD student in the Department of Electrical Engineering at the Indian Institute of Science, Bengaluru,
 advised by Prof. Chandra Sekhar Seelamantula.
 
-My research brings ideas from signal processing into 3D scene representation and neural rendering.
+Earlier, I worked on reflection removal in colour images (flash photography and spectacles on faces).
+
+My research now brings ideas from signal processing into 3D scene representation and neural rendering.
 I study how the choice of reconstruction kernel shapes 3D Gaussian Splatting and radiance fields,
 for example replacing Gaussians with compactly supported B-splines ([SplineSplat](https://nygelakany.github.io/splinesplat/)),
 and how such representations extend to dynamic scenes.

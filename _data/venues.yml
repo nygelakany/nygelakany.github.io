@@ -2,3 +2,13 @@
 "SIGGRAPH Asia":
   url: https://asia.siggraph.org/2025/
   color: "#b3263b"
+
+"LNEE":
+  url: https://www.springer.com/series/7818
+  color: "#3a6ea5"
+
+"SSRN":
+  color: "#5b6170"
+
+"TechRxiv":
+  color: "#5b6170"
