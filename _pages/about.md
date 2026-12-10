@@ -6,8 +6,7 @@ subtitle: PhD student, Department of Electrical Engineering, <a href="https://ii
 
 profile:
   align: right
-  # TODO: add a photo as assets/img/prof_pic.jpg, then uncomment the next line.
-  # image: prof_pic.jpg
+  image: prof_pic.jpg # photo from the Spectrum Lab, IISc profile page
   image_circular: false
   # more_info: >
   #   <p>Office room, Department of Electrical Engineering</p>
@@ -19,7 +18,7 @@ social: true # shows the links from _data/socials.yml
 announcements:
   enabled: true # shows the items in _news/
   scrollable: true
-  limit: 5
+  limit: 8
 
 latest_posts:
   enabled: false
