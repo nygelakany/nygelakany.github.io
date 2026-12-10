@@ -9,10 +9,9 @@ profile:
   # TODO: add a photo as assets/img/prof_pic.jpg, then uncomment the next line.
   # image: prof_pic.jpg
   image_circular: false
-  more_info: >
-    <p>Department of Electrical Engineering</p>
-    <p>Indian Institute of Science</p>
-    <p>Bengaluru 560012, India</p>
+  # more_info: >
+  #   <p>Office room, Department of Electrical Engineering</p>
+  #   <p>Indian Institute of Science, Bengaluru 560012</p>
 
 selected_papers: true # lists papers marked selected={true} in _bibliography/papers.bib
 social: true # shows the links from _data/socials.yml

@@ -6,8 +6,7 @@ title: blank # the website title (if blank, full name will be used instead)
 first_name: Nygel
 middle_name: George
 last_name: Thomas
-contact_note: >
-  Email is the best way to reach me.
+contact_note: # TODO: e.g. "Email is the best way to reach me." once an email is added in _data/socials.yml
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
   Nygel George Thomas, PhD student at the Indian Institute of Science, Bengaluru. Research on 3D Gaussian Splatting, radiance fields and signal processing.
 footer_text: >

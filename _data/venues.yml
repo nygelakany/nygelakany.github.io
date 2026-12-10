@@ -8,7 +8,9 @@
   color: "#3a6ea5"
 
 "SSRN":
+  url: https://www.ssrn.com
   color: "#5b6170"
 
 "TechRxiv":
+  url: https://www.techrxiv.org
   color: "#5b6170"
