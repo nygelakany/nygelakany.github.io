@@ -1,0 +1,28 @@
+# Edit this file to change what the videos page shows.
+# bin/update_youtube.py reads it and writes _data/youtube.json (latest videos and playlist details).
+# The deploy workflow runs that script every day, so new uploads appear automatically.
+channel:
+  title: unLearn with NYgel
+  url: https://www.youtube.com/@unlearnwithNY
+  id: UCQIky1p0EC1_veEjjYYwSWQ
+
+latest_count: 9 # how many recent uploads to show
+
+# Playlists shown as courses, in this order. Get the id from the playlist URL (list=...).
+playlists:
+  - id: PLXC2VwjjVxrQ
+    title: Mathematics of 3D Gaussian Splatting
+  - id: PLmayDdhyWdhwQpeUBtvljPiY9_Q1vWFWl
+    title: Graphics
+  - id: PLmayDdhyWdhwxVF1wQ8kQfua6jy7fgG2B
+    title: Matrix Theory
+  - id: PLmayDdhyWdhz_RyLN1bjIYH-jsl4pADmb
+    title: Digital Image Processing
+  - id: PLmayDdhyWdhwve6yD5a4tDFBuO3KDmUNZ
+    title: Optimization
+  - id: PLmayDdhyWdhxrgvWL9K9GZ3AOvhSJf8ol
+    title: Linear Algebra (Malayalam)
+  - id: PLmayDdhyWdhxO52R0gBUydMk4CmHWUmKA
+    title: Machine Learning (Malayalam)
+  - id: PLmayDdhyWdhwD0D2JamOMGf3moa8hlCqT
+    title: PhD Admission Experience (Malayalam)

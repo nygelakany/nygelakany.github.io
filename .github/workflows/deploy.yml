@@ -56,6 +56,8 @@ on:
       - "!docs/INSTALL.md"
       - "!README.md"
   workflow_dispatch:
+  schedule:
+    - cron: "30 1 * * *" # daily at 07:00 IST: rebuild so new YouTube uploads appear
 
 permissions:
   contents: write
@@ -91,6 +93,11 @@ jobs:
           valueFile: "_config.yml"
           propertyPath: "giscus.repo"
           value: ${{ github.repository }}
+      - name: Refresh YouTube data 📺
+        continue-on-error: true # keeps the committed _data/youtube.json if YouTube is unreachable
+        run: |
+          pip3 install pyyaml
+          python3 bin/update_youtube.py
       - name: Install and Build 🔧
         run: |
           sudo apt-get update && sudo apt-get install -y imagemagick

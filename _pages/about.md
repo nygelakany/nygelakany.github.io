@@ -35,4 +35,9 @@ I study how the choice of reconstruction kernel shapes 3D Gaussian Splatting and
 for example replacing Gaussians with compactly supported B-splines ([SplineSplat](https://nygelakany.github.io/splinesplat/)),
 and how such representations extend to dynamic scenes.
 
+I also teach on my YouTube channel, [unLearn with NYgel](/videos/), with lecture series on linear algebra,
+computer graphics, image processing and the mathematics of 3D Gaussian Splatting.
+
+Outside research, I occasionally sing cover songs ([YouTube](https://www.youtube.com/@93nygel)).
+
 <!-- TODO: add a sentence on current interests, and a line such as "I am looking for internships / postdoc positions" if relevant. -->

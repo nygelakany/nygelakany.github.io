@@ -1,0 +1,112 @@
+{
+  "channel": {
+    "title": "unLearn with NYgel",
+    "url": "https://www.youtube.com/@unlearnwithNY",
+    "id": "UCQIky1p0EC1_veEjjYYwSWQ"
+  },
+  "latest": [
+    {
+      "id": "36j0MWGMinQ",
+      "title": "Lecture 01 Vectors, Functions, Gradients and Jacobians",
+      "published": "2026-08-19"
+    },
+    {
+      "id": "TgLw25wsarw",
+      "title": "Lecture 00 - Intro",
+      "published": "2026-08-19"
+    },
+    {
+      "id": "dRWoPMHhzbA",
+      "title": "8  Scalar Field Visualization",
+      "published": "2025-10-04"
+    },
+    {
+      "id": "rz44cm-Elog",
+      "title": "11  Variants of Marching Cubes and its Analysis",
+      "published": "2025-10-04"
+    },
+    {
+      "id": "298JUqSIh_4",
+      "title": "10  Ambiguity in Marching Cubes and Asymptotic Decider",
+      "published": "2025-10-04"
+    },
+    {
+      "id": "lq1z-l5mlZg",
+      "title": "9  Isocontours and marching cubes",
+      "published": "2025-10-04"
+    },
+    {
+      "id": "3dA7i6nU7DA",
+      "title": "48  Unitary Equivalence",
+      "published": "2025-09-23"
+    },
+    {
+      "id": "BJScfdu5Te8",
+      "title": "47  Unitary and Real Orthogonal Matrix",
+      "published": "2025-09-23"
+    },
+    {
+      "id": "VBoPKFXpo2w",
+      "title": "46  Left Eigen Vectors and Biorthogonality",
+      "published": "2025-09-23"
+    }
+  ],
+  "playlists": [
+    {
+      "id": "PLXC2VwjjVxrQ",
+      "title": "Mathematics of 3D Gaussian Splatting",
+      "first_video": "36j0MWGMinQ",
+      "count": 2,
+      "updated": "2026-08-19"
+    },
+    {
+      "id": "PLmayDdhyWdhwQpeUBtvljPiY9_Q1vWFWl",
+      "title": "Graphics",
+      "first_video": "Bnubm7vOx04",
+      "count": 11,
+      "updated": "2025-10-04"
+    },
+    {
+      "id": "PLmayDdhyWdhwxVF1wQ8kQfua6jy7fgG2B",
+      "title": "Matrix Theory",
+      "first_video": "CL2hiqE8lFQ",
+      "count": 15,
+      "updated": "2025-09-15"
+    },
+    {
+      "id": "PLmayDdhyWdhz_RyLN1bjIYH-jsl4pADmb",
+      "title": "Digital Image Processing",
+      "first_video": "zMsczuAC4k0",
+      "count": 6,
+      "updated": "2025-09-15"
+    },
+    {
+      "id": "PLmayDdhyWdhwve6yD5a4tDFBuO3KDmUNZ",
+      "title": "Optimization",
+      "first_video": "s6bF8OpsXN4",
+      "count": 3,
+      "updated": "2023-10-13"
+    },
+    {
+      "id": "PLmayDdhyWdhxrgvWL9K9GZ3AOvhSJf8ol",
+      "title": "Linear Algebra (Malayalam)",
+      "first_video": "yM9eRTxfeE8",
+      "count": 11,
+      "updated": "2023-05-05"
+    },
+    {
+      "id": "PLmayDdhyWdhxO52R0gBUydMk4CmHWUmKA",
+      "title": "Machine Learning (Malayalam)",
+      "first_video": "jt0_ywt91xA",
+      "count": 3,
+      "updated": "2024-02-10"
+    },
+    {
+      "id": "PLmayDdhyWdhwD0D2JamOMGf3moa8hlCqT",
+      "title": "PhD Admission Experience (Malayalam)",
+      "first_video": "9XcVCQGrQHo",
+      "count": 2,
+      "updated": "2023-05-14"
+    }
+  ]
+}
